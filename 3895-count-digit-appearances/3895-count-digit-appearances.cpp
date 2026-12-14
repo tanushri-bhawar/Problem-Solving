@@ -6,9 +6,8 @@ public:
         {
             while(i)
             {
-                int tmp=i%10;
+                if(i%10==digit)cnt++;
                 i/=10;
-                if(tmp==digit)cnt++;
             }
         }
         return cnt;
